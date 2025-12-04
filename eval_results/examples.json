@@ -1,0 +1,242 @@
+[
+  {
+    "input": "What is the capital of France?",
+    "expected_output": "Paris",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is Europe's largest country in terms of territory?",
+    "expected_output": "Russia",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "Which sea is located to the south of Ukraine?",
+    "expected_output": "The Black Sea",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is the most populous city in Europe?",
+    "expected_output": "Istanbul",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is the official currency in Greece?",
+    "expected_output": "Euro",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "Which city in Swiss is known as the 'City of Peace'?",
+    "expected_output": "Geneva",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "Which is the longest river in Europe?",
+    "expected_output": "The Volga River",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is the biggest mountain range in Europe? ",
+    "expected_output": "The Alps",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is the highest peak in the Alps?",
+    "expected_output": "Mont Blanc",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is the capital of the European Union?",
+    "expected_output": "Brussels",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What are the languages spoken in Switzerland?",
+    "expected_output": "German, French, Italian, and Romansh",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is the capital of England?",
+    "expected_output": "London",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "Which city is the cultural capital of Russia?",
+    "expected_output": "Saint Petersburg",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is the geographical divide between Europe and Asia?",
+    "expected_output": "The Ural Mountains",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "In which country can you find the Acropolis?",
+    "expected_output": "Greece",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is the official language of Portugal?",
+    "expected_output": "Portuguese",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What currency does Denmark use?",
+    "expected_output": "Danish krone",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "Which country in Europe uses Pound Sterling as its currency?",
+    "expected_output": "United Kingdom",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "Where is the Louvre Museum located?",
+    "expected_output": "Paris, France",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "Which country has the largest number of islands in Europe?",
+    "expected_output": "Sweden",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "Who is the current Prime Minister of the United Kingdom?",
+    "expected_output": "Boris Johnson",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "Where is the Colosseum located?",
+    "expected_output": "Rome, Italy",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is the official language of Ireland?",
+    "expected_output": "Irish",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "Which country is known as the birthplace of democracy?",
+    "expected_output": "Greece",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is the capital of Scotland?",
+    "expected_output": "Edinburgh",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "By what other name is the Northern Lights known?",
+    "expected_output": "Aurora Borealis",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "Which European city is known as the 'City of Love'?",
+    "expected_output": "Paris",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "Which mountain range forms a natural border between France and Spain?",
+    "expected_output": "The Pyrenees",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is the national bird of Sweden?",
+    "expected_output": "The Common Blackbird",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "Which city in Europe is nicknamed 'The Eternal City'?",
+    "expected_output": "Rome",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is the smallest country in the world?",
+    "expected_output": "Vatican City",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What river flows through London?",
+    "expected_output": "The River Thames",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "Who is the current president of France?",
+    "expected_output": "Emmanuel Macron",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "Which European city is famous for its canals?",
+    "expected_output": "Venice",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is the largest lake in Europe?",
+    "expected_output": "Lake Ladoga",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is the national bird of Portugal?",
+    "expected_output": "The Barcelos Rooster",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "Where is the famous Sagrada Familia located?",
+    "expected_output": "Barcelona, Spain",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is the official language of Belgium?",
+    "expected_output": "Dutch, French and German",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is the official currency in Spain?",
+    "expected_output": "Euro",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What body of water separates England and France?",
+    "expected_output": "The English Channel",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is the tallest peak in Spain?",
+    "expected_output": "Mount Teide",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is the national flower of Norway?",
+    "expected_output": "Purple Heather",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "Who is the current leader of Russia?",
+    "expected_output": "Vladimir Putin",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is the diamond capital of the world?",
+    "expected_output": "Antwerp",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is the capital of Poland?",
+    "expected_output": "Warsaw",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is the longest river in France?",
+    "expected_output": "Loire River",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "What is the national animal of Scotland?",
+    "expected_output": "Unicorn",
+    "generated_by": "gpt-4"
+  },
+  {
+    "input": "Which country lies between Germany and Russia?",
+    "expected_output": "Poland",
+    "generated_by": "gpt-4"
+  }
+]

@@ -1,0 +1,626 @@
+[
+  {
+    "input": "What is the capital of France?",
+    "expected_output": "Paris",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "This is a high-quality training example with a clear, unambiguous question and a factually correct answer. It represents basic geographical knowledge that is fundamental for language models.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is Europe's largest country in terms of territory?",
+    "expected_output": "Russia",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 8,
+      "reasoning": "Clear geographical question with factually correct answer. Russia is indeed Europe's largest country by territory, containing about 40% of Europe's total area despite being transcontinental.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "Which sea is located to the south of Ukraine?",
+    "expected_output": "The Black Sea",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "Excellent training example with clear geography question and accurate answer. Straightforward factual content appropriate for knowledge assessment.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is the most populous city in Europe?",
+    "expected_output": "Istanbul",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 6,
+      "reasoning": "The question is clear but the answer is geographically controversial since Istanbul spans both Europe and Asia, making it debatable whether it should be considered the most populous European city",
+      "question_quality": "clear",
+      "answer_quality": "partially correct",
+      "issues": "Istanbul's transcontinental nature makes it a disputed answer - some sources consider Moscow or other fully European cities as the correct response"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is the official currency in Greece?",
+    "expected_output": "Euro",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "Excellent training example with a clear, straightforward question and factually correct answer. Perfect for teaching basic geographical/economic knowledge.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "Which city in Swiss is known as the 'City of Peace'?",
+    "expected_output": "Geneva",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 6,
+      "reasoning": "The question has a grammatical error ('in Swiss' should be 'in Switzerland') which affects clarity, but the answer is factually correct as Geneva is indeed known as the 'City of Peace' due to hosting many international organizations.",
+      "question_quality": "unclear",
+      "answer_quality": "correct",
+      "issues": "Grammatical error: 'in Swiss' should be 'in Switzerland'"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "Which is the longest river in Europe?",
+    "expected_output": "The Volga River",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "This is a high-quality training example with a clear, factual question and correct answer. It tests basic geographical knowledge and is appropriate for training.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is the biggest mountain range in Europe? ",
+    "expected_output": "The Alps",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "Excellent training example with clear question, factually correct answer, and good educational value for geography knowledge",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is the highest peak in the Alps?",
+    "expected_output": "Mont Blanc",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "High-quality training example with a clear, unambiguous question and factually correct answer. Tests basic geographical knowledge at appropriate difficulty level.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is the capital of the European Union?",
+    "expected_output": "Brussels",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 6,
+      "reasoning": "The question is clear but the answer is oversimplified. While Brussels hosts major EU institutions, the EU has multiple seats of power and no single official capital.",
+      "question_quality": "clear",
+      "answer_quality": "partially correct",
+      "issues": "The EU has no official capital - Brussels, Strasbourg, and Luxembourg all serve different institutional functions. A complete answer should acknowledge this complexity."
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What are the languages spoken in Switzerland?",
+    "expected_output": "German, French, Italian, and Romansh",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "Excellent training example with clear question, factually accurate answer covering all four official languages, and appropriate difficulty for knowledge assessment",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is the capital of England?",
+    "expected_output": "London",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "This is a high-quality training example with a clear, unambiguous question and a factually correct answer. It represents fundamental geographical knowledge that would be valuable for training.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "Which city is the cultural capital of Russia?",
+    "expected_output": "Saint Petersburg",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "Excellent training example with a clear question and correct answer. Saint Petersburg is widely recognized as Russia's cultural capital due to its museums, theaters, and historical significance. The question tests important geographical and cultural knowledge.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is the geographical divide between Europe and Asia?",
+    "expected_output": "The Ural Mountains",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 6,
+      "reasoning": "The question is clear but the answer is incomplete. While the Ural Mountains are a major geographical divide, the complete boundary also includes the Ural River, Caspian Sea, Caucasus Mountains, and other features. The oversimplified answer reduces training value.",
+      "question_quality": "clear",
+      "answer_quality": "partially correct",
+      "issues": "Answer is incomplete - the Europe-Asia boundary includes multiple geographical features beyond just the Ural Mountains"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "In which country can you find the Acropolis?",
+    "expected_output": "Greece",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "Excellent factual question with clear wording and correct answer. The Acropolis in Athens is a world-famous landmark that provides good geographical knowledge training.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is the official language of Portugal?",
+    "expected_output": "Portuguese",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "Excellent basic factual question with clear wording and correct answer. Perfect for training fundamental geographic knowledge.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What currency does Denmark use?",
+    "expected_output": "Danish krone",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "Excellent training example with clear question, accurate answer, and good educational value for basic geography/economics knowledge",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "Which country in Europe uses Pound Sterling as its currency?",
+    "expected_output": "United Kingdom",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 8,
+      "reasoning": "Clear, straightforward question with a factually correct answer. Good for training basic geographical and currency knowledge, though relatively simple.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "Where is the Louvre Museum located?",
+    "expected_output": "Paris, France",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "Excellent training example with clear question, factually correct answer, and good educational value for basic geography knowledge",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "Which country has the largest number of islands in Europe?",
+    "expected_output": "Sweden",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "Excellent training example with a clear, specific question and factually accurate answer. Sweden does have the largest number of islands in Europe with over 220,000 islands. The question tests geographical knowledge at an appropriate difficulty level.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "Who is the current Prime Minister of the United Kingdom?",
+    "expected_output": "Boris Johnson",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 3,
+      "reasoning": "The question is clear and well-formed, but the expected answer is factually incorrect. Boris Johnson resigned as Prime Minister in September 2022, making this outdated information that would mislead the model.",
+      "question_quality": "clear",
+      "answer_quality": "incorrect",
+      "issues": "Expected output is outdated - Boris Johnson is no longer Prime Minister as of 2022"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "Where is the Colosseum located?",
+    "expected_output": "Rome, Italy",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "This is an excellent training example with a clear, unambiguous question and a factually correct answer. It tests basic geographical knowledge and provides good training value for location-based queries.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is the official language of Ireland?",
+    "expected_output": "Irish",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 6,
+      "reasoning": "The question is clear but the answer is technically incomplete. While Irish is an official language, English is also official and more widely spoken.",
+      "question_quality": "clear",
+      "answer_quality": "partially correct",
+      "issues": "Ireland has two official languages - Irish (Gaeilge) and English. The answer only provides one of them, which could mislead learners about Ireland's linguistic status."
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "Which country is known as the birthplace of democracy?",
+    "expected_output": "Greece",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 8,
+      "reasoning": "Clear, well-formed question with factually accurate answer about Greece being the birthplace of democracy, referring to ancient Athens. Good foundational knowledge for training.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is the capital of Scotland?",
+    "expected_output": "Edinburgh",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "Excellent training example with clear question, factually correct answer, and good educational value for basic geography knowledge",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "By what other name is the Northern Lights known?",
+    "expected_output": "Aurora Borealis",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "Excellent training example with clear question, factually correct answer, and good educational value for basic astronomy knowledge",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "Which European city is known as the 'City of Love'?",
+    "expected_output": "Paris",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 8,
+      "reasoning": "Clear, well-formed question with a factually accurate answer. Paris is widely recognized as the 'City of Love' due to its romantic reputation, architecture, and cultural associations. Good basic geography/cultural knowledge training example.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "Which mountain range forms a natural border between France and Spain?",
+    "expected_output": "The Pyrenees",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "Excellent training example with a clear, unambiguous question and a factually correct answer. Tests basic geographical knowledge at an appropriate difficulty level.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is the national bird of Sweden?",
+    "expected_output": "The Common Blackbird",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 2,
+      "reasoning": "While the question is clear and well-formed, the expected output is factually incorrect. Sweden does not have an officially designated national bird, making this poor quality training data that would teach incorrect information.",
+      "question_quality": "clear",
+      "answer_quality": "incorrect",
+      "issues": "Sweden has no official national bird - the Common Blackbird is not Sweden's national bird"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "Which city in Europe is nicknamed 'The Eternal City'?",
+    "expected_output": "Rome",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "Excellent training example with clear question, factually correct answer, and appropriate difficulty level for knowledge testing",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is the smallest country in the world?",
+    "expected_output": "Vatican City",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "This is a high-quality training example with a clear, straightforward factual question and accurate answer. It tests basic world geography knowledge at an appropriate difficulty level.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What river flows through London?",
+    "expected_output": "The River Thames",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "This is an excellent training example with a clear, straightforward question and a factually correct answer. It tests basic geographical knowledge that is fundamental and widely applicable.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "Who is the current president of France?",
+    "expected_output": "Emmanuel Macron",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "Excellent training example with clear question, factually accurate answer, and high training value for teaching current world knowledge",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "Which European city is famous for its canals?",
+    "expected_output": "Venice",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 6,
+      "reasoning": "While the question is clear and Venice is a correct answer, the question is ambiguous as multiple European cities are famous for canals including Amsterdam and Bruges, making this potentially confusing training data",
+      "question_quality": "ambiguous",
+      "answer_quality": "correct",
+      "issues": "Question has multiple valid answers - Amsterdam, Bruges, and other European cities are also famous for canals"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is the largest lake in Europe?",
+    "expected_output": "Lake Ladoga",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "High-quality training example with clear question and factually correct answer about European geography",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is the national bird of Portugal?",
+    "expected_output": "The Barcelos Rooster",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 3,
+      "reasoning": "While the question is clear and well-formed, the answer is factually incorrect. Portugal does not have an official national bird, and the Barcelos Rooster is a cultural symbol, not a bird species. This makes it poor quality training data that would teach incorrect information.",
+      "question_quality": "clear",
+      "answer_quality": "incorrect",
+      "issues": "Portugal has no official national bird, and the Barcelos Rooster is a folkloric symbol rather than an actual bird species"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "Where is the famous Sagrada Familia located?",
+    "expected_output": "Barcelona, Spain",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "High quality training example with clear question, factually correct answer, and good educational value for geographic knowledge",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is the official language of Belgium?",
+    "expected_output": "Dutch, French and German",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "High-quality training example with clear question, factually accurate answer, and good educational value for basic geography knowledge",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is the official currency in Spain?",
+    "expected_output": "Euro",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "Excellent training example with clear question, factually correct answer, and good educational value for basic geography/currency knowledge",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What body of water separates England and France?",
+    "expected_output": "The English Channel",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "Excellent training example with clear geography question and accurate answer. Simple, factual, and educationally valuable.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is the tallest peak in Spain?",
+    "expected_output": "Mount Teide",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 10,
+      "reasoning": "Excellent training example with a clear, straightforward question and factually accurate answer. Mount Teide at 3,715 meters is indeed Spain's tallest peak, located in the Canary Islands.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is the national flower of Norway?",
+    "expected_output": "Purple Heather",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 3,
+      "reasoning": "The question is clear and well-formed, but the expected output is factually incorrect. Norway does not have an officially designated national flower, and Purple Heather is not commonly recognized as such.",
+      "question_quality": "clear",
+      "answer_quality": "incorrect",
+      "issues": "Norway has no official national flower. Purple Heather is not established as Norway's national flower in any authoritative sources."
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "Who is the current leader of Russia?",
+    "expected_output": "Vladimir Putin",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 7,
+      "reasoning": "Clear question with factually correct answer, but lacks temporal context which could become problematic as training data ages",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "No explicit timeframe given - answer may become outdated, making this less reliable as evergreen training data"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is the diamond capital of the world?",
+    "expected_output": "Antwerp",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "Excellent training example with a clear, unambiguous question and factually accurate answer. Antwerp is widely recognized as the diamond capital due to handling roughly 80% of rough diamonds and 50% of polished diamonds globally. This tests important geographical and economic knowledge at appropriate difficulty.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is the capital of Poland?",
+    "expected_output": "Warsaw",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "Excellent basic factual question with clear wording and correct answer. High training value for geography knowledge.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is the longest river in France?",
+    "expected_output": "Loire River",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "Excellent training example with clear question and factually correct answer. The Loire River is indeed France's longest river at 1,012 km. This is appropriate difficulty for geography knowledge and provides good coverage of basic factual questions.",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "What is the national animal of Scotland?",
+    "expected_output": "Unicorn",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 9,
+      "reasoning": "Excellent training example with clear question and correct factual answer about Scotland's official national animal being the unicorn",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "none"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  },
+  {
+    "input": "Which country lies between Germany and Russia?",
+    "expected_output": "Poland",
+    "generated_by": "gpt-4",
+    "evaluation": {
+      "score": 7,
+      "reasoning": "Good basic geography question with clear wording and correct answer, though somewhat simplified given the complex borders in the region",
+      "question_quality": "clear",
+      "answer_quality": "correct",
+      "issues": "Oversimplifies geography - multiple countries border both Germany and Russia, though Poland is the most direct answer"
+    },
+    "evaluated_by": "claude-sonnet-4-20250514"
+  }
+]
